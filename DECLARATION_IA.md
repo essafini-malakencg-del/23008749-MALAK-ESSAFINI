@@ -4,10 +4,10 @@
 **Projet :** CI13 — Marchés exportateurs à fort potentiel
 
 ## Outils utilisés
-[À compléter honnêtement. Écrire « Aucun » si aucun outil d'IA générative n'a été utilisé.]
+Kaggle, Deepseek, CLAUDE AI 
 
 ## Tâches concernées
-[À compléter : par exemple compréhension de l'énoncé, écriture ou correction de code, rédaction, relecture.]
+compréhension des énoncé, correction et nettoyage des données, mise en forme. 
 
 ## Vérification effectuée
-[À compléter : ce que j'ai relu, exécuté et contrôlé moi-même.]
+J'ai tout vérifié 
